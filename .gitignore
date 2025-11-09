@@ -1,0 +1,137 @@
+# Python-generated files
+__pycache__/
+# ----------------------------------------
+# Django / Python recommended .gitignore
+# Consolidated from community templates and merged
+# with the project's existing rules
+# ----------------------------------------
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codgwy]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Media, static and collected files
+media/
+static/
+staticfiles/
+
+# Celery
+celerybeat-schedule*
+celerybeat.pid
+
+# Redis / Broker
+*.rdb
+*.aof
+*.pid
+
+# Virtual environments
+.env
+.envrc
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swo
+*.swp
+*.DS_Store
+Thumbs.db
+
+# JetBrains IDEs (more specific entries can be added if needed)
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+
+# Misc
+.history
+
+# Tooling caches
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+__pypackages__/
+
+# Node / frontend build
+node_modules/
+dist/
+
+# pyproject / lock files: usually keep locks, commented here for reference
+# uv.lock
+# poetry.lock
+# Pipfile.lock
+
+# Project specific
+logs/
+*.log
+
+# IDE / Editor specific additional ignores
+.pylint.d/
+
+# Binaries
+*.exe
+*.dll
+*.so
